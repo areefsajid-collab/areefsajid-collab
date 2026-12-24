@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./codec.svg" width="100%" alt="Codec call: Areef, CS at IBA Karachi" />
+<img src="./github-banner.gif" width="100%" alt="Areef's animated codec banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&color=4ADE80&center=true&vCenter=true&width=600&lines=Software+%7C+Web+%7C+Cybersecurity+%7C+Hardware;Tactical+Espionage+Development;Surviving+one+bug+at+a+time" alt="Typing animation" />
 
@@ -41,7 +41,7 @@ CS student at IBA Karachi. I build full-stack  apps, poke at security, and make 
 ## 🗺️ Patrol log
 
 <div align="center">
-<img src="./patrol.svg" width="100%" alt="Zed and Mira on patrol" />
+<img src="./codec.svg" width="100%" alt="Codec call: Areef, CS at IBA Karachi" />
 <img src="https://ghchart.rshah.org/4ade80/areefsajid-collab" width="100%" alt="Contribution graph" />
 
 *Endure and survive. Then commit and push.*
