@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 100" width="850" height="100">
+<style>
+  .zed{animation:right 18s linear infinite}
+  .mira{animation:left 22s linear infinite}
+  .a,.b{transform-box:fill-box;transform-origin:top;animation:swing .5s ease-in-out infinite alternate}
+  .b{animation-delay:-.5s}
+  @keyframes right{from{transform:translateX(-60px)}to{transform:translateX(880px)}}
+  @keyframes left{from{transform:translateX(880px)}to{transform:translateX(-60px)}}
+  @keyframes swing{from{transform:rotate(22deg)}to{transform:rotate(-22deg)}}
+</style>
+<line x1="0" y1="92" x2="850" y2="92" stroke="#1f7a45" stroke-width="2" stroke-dasharray="6 6"/>
+
+<g class="zed">
+  <rect class="a" x="13" y="66" width="7" height="26" fill="#475569"/>
+  <rect class="b" x="21" y="66" width="7" height="26" fill="#64748b"/>
+  <path d="M10 34 H30 L36 70 H5 Z" fill="#facc15"/>
+  <circle cx="20" cy="22" r="14" fill="#facc15"/>
+  <circle cx="23" cy="24" r="9" fill="#c98e65"/>
+  <circle cx="27" cy="23" r="1.6" fill="#020c06"/>
+  <rect x="24" y="48" width="20" height="13" rx="2" fill="#94a3b8"/>
+  <circle cx="34" cy="54" r="2" fill="#4ade80"/>
+</g>
+
+<g class="mira">
+  <rect class="a" x="13" y="66" width="7" height="26" fill="#c2410c"/>
+  <rect class="b" x="21" y="66" width="7" height="26" fill="#ea580c"/>
+  <rect x="10" y="36" width="21" height="34" rx="6" fill="#e2e8f0"/>
+  <rect x="11" y="51" width="19" height="21" fill="#ea580c"/>
+  <path d="M14 52 L12 38 M27 52 L29 38" stroke="#ea580c" stroke-width="3"/>
+  <circle cx="20" cy="22" r="12" fill="#a66e4a"/>
+  <path d="M7 24 Q5 6 22 8 Q34 8 33 20 Q22 12 13 19 L12 30 Z" fill="#7c3aed"/>
+  <rect x="7" y="16" width="20" height="3" fill="#020c06"/>
+  <circle cx="12" cy="18" r="5" fill="#4ade80" stroke="#020c06" stroke-width="2"/>
+  <circle cx="14" cy="26" r="1.6" fill="#020c06"/>
+</g>
+</svg>
