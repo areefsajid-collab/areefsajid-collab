@@ -8,7 +8,7 @@
 
 ## ❗ Mission briefing
 
-CS student at IBA Karachi. I build full-stack web apps, poke at security, and make ESP32 hardware do things. I sneak past bugs like it's Shadow Moses and ration coffee like it's the last health kit.
+CS student at IBA Karachi. I build full-stack  apps, poke at security, and make ESP32 hardware do things. I sneak past bugs like it's Shadow Moses and ration coffee like it's the last health kit.
 
 ## 🎒 Backpack
 
@@ -36,7 +36,7 @@ CS student at IBA Karachi. I build full-stack web apps, poke at security, and ma
 | [**ACED-by-Areef**](https://github.com/areefsajid-collab/ACED-by-Areef) | Free worksheets for Grades 1–8, with an AI tutor |
 | [**ESP32-Projects-Beginner**](https://github.com/areefsajid-collab/ESP32-Projects-Beginner) | Learning microprocessors and IoT security |
 | **Cybersecurity training** | Learning how things break so I can defend them |
-| **Side quests** | Python, PostgreSQL, Redis and whatever else I find while scavenging |
+| **Side quests** | Python, PostgreSQL, Redis and whatever else I find while scavenging, which is alot. |
 
 ## 🗺️ Patrol log
 
